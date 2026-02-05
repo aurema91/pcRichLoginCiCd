@@ -4,7 +4,7 @@ A Python-based test automation framework for testing the PC Richard login functi
 
 ## 🎯 Project Overview
 
-This project implements automated testing for the PC Richard & Son website login functionality. It uses the Page Object Model (POM) design pattern to ensure maintainable and scalable test automation.
+This project implements automated testing for the PC Richard & Son website login functionality, Specifically, it focuses on testing the login function's capabilities when incorrect usernames and passwords are entered. It uses the Page Object Model (POM) design pattern to ensure maintainable and scalable test automation.
 
 ### Features
 
