@@ -1,0 +1,20 @@
+version: "3"
+services:
+  # The Browser Service
+  selenium-chrome:
+    image: selenium/standalone-chrome:latest
+    container_name: selenium-chrome
+    ports:
+      - "4444:4444"
+    shm_size: "2g" # Important for Chrome to not crash
+
+  # The Test Runner Service
+  test-runner:
+    build: .
+    container_name: pcRich_login-tests
+    depends_on:
+      - selenium-chrome
+    volumes:
+      - ./reports:/app/reports # Map reports folder to host to see results
+    environment:
+      - PYTHONUNBUFFERED=1
